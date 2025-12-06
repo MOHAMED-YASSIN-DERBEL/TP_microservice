@@ -1,0 +1,6 @@
+com\lab\notification\consumer\OrderNotificationConsumer.class
+com\lab\notification\repository\NotificationRepository.class
+com\lab\notification\NotificationServiceApplication.class
+com\lab\notification\dto\OrderEventDTO.class
+com\lab\notification\model\Notification.class
+com\lab\notification\health\KafkaHealthIndicator.class

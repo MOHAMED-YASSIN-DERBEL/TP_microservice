@@ -1,0 +1,12 @@
+# .dockerignore for Notification Service
+target/
+!target/notification-service-1.0.0.jar
+.mvn/
+mvnw
+mvnw.cmd
+*.md
+.git
+.gitignore
+.idea
+*.iml
+.vscode

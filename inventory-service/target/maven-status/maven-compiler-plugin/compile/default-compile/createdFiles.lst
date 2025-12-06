@@ -1,0 +1,8 @@
+com\lab\inventory\dto\OrderEventDTO.class
+com\lab\inventory\health\KafkaHealthIndicator.class
+com\lab\inventory\InventoryServiceApplication.class
+com\lab\inventory\config\KafkaConsumerConfig.class
+com\lab\inventory\config\KafkaErrorHandler.class
+com\lab\inventory\model\InventoryItem.class
+com\lab\inventory\consumer\OrderConsumer.class
+com\lab\inventory\repository\InventoryRepository.class

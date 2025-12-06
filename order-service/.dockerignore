@@ -1,0 +1,12 @@
+# .dockerignore for Order Service
+target/
+!target/order-service-1.0.0.jar
+.mvn/
+mvnw
+mvnw.cmd
+*.md
+.git
+.gitignore
+.idea
+*.iml
+.vscode

@@ -1,0 +1,8 @@
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\consumer\OrderConsumer.java
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\InventoryServiceApplication.java
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\repository\InventoryRepository.java
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\config\KafkaErrorHandler.java
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\dto\OrderEventDTO.java
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\config\KafkaConsumerConfig.java
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\model\InventoryItem.java
+C:\Users\derbe\OneDrive\Bureau\tpmicroservice\inventory-service\src\main\java\com\lab\inventory\health\KafkaHealthIndicator.java
